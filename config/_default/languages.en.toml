@@ -10,7 +10,7 @@ title = "jcosta.dev"
 [params.author]
 name = "Juliano Costa"
 image = "img/jcosta.jpg"
-headline = "OpenTelemetry, observability and the cloud native"
+headline = "OpenTelemetry, observability and cloud native"
 links = [
   { github = "https://github.com/julianocosta89" },
   { linkedin = "https://www.linkedin.com/in/julianocosta89" },
