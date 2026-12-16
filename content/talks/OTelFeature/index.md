@@ -1,7 +1,7 @@
 +++
 title = 'OpenFeature as a Control Plane for OpenTelemetry'
 date = 2026-11-12
-description = "OpenFeature as a Control Plane for OpenTelemetry."
+description = "Using OpenFeature flags to change OpenTelemetry instrumentation at runtime, with no redeploys or restarts, from KubeCon. Recording, slides and example code."
 tags = [
     'OpenTelemetry',
     'OpenFeature',
