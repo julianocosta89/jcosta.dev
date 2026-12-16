@@ -1,7 +1,7 @@
 +++
 title = 'What OpenTelemetry Users Taught Us About Developer Experience'
 date = 2026-10-05
-description = "What OpenTelemetry Users Taught Us About Developer Experience ."
+description = "How surveys and production stories from Mastodon, Adobe and Skyscanner changed what the OpenTelemetry DevEx SIG works on, from Observability Summit EU. Recording and slides."
 tags = [
     'OpenTelemetry',
     'Developer Experience',

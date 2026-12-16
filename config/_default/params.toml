@@ -6,14 +6,17 @@ enableCodeCopy = true
 
 disableImageOptimization = false
 
+logo = "img/logo.png" # same image as the favicon
 defaultBackgroundImage = "img/westerlund2.jpg"
+backgroundCanvas = true # render defaultBackgroundImage as a fixed backdrop on every page
 
 highlightCurrentMenuArea = true
+smartTOC = true
 
 fediCreator = "@julianocosta89@mastodon.social"
 
 [header]
-  layout = "fixed"
+  layout = "floating" # glass header with Cmd/Ctrl+K search shortcut
 
 [footer]
   showMenu = true
@@ -45,6 +48,10 @@ fediCreator = "@julianocosta89@mastodon.social"
   showHeadingAnchors = true
   showPagination = true
   showReadingTime = true
+  showReadingProgress = true
+  showEdit = true
+  editURL = "https://github.com/julianocosta89/jcosta.dev/blob/main/content/"
+  editAppendPath = true
   showTableOfContents = true
   showRelatedContent = true
   relatedContentLimit = 3
@@ -70,6 +77,7 @@ fediCreator = "@julianocosta89@mastodon.social"
   showBreadcrumbs = false
   showTableOfContents = false
   showCards = true
+  featureImageHover = true
   groupByYear = true
   cardView = true
   cardViewScreenWidth = false

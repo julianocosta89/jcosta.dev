@@ -16,5 +16,6 @@ links = [
   { linkedin = "https://www.linkedin.com/in/julianocosta89" },
   { mastodon = "https://mastodon.social/@julianocosta89" },
   { bluesky = "https://bsky.app/profile/jcosta.dev" },
-  { stack-overflow = "https://stackoverflow.com/users/julianocosta89" }
+  { stack-overflow = "https://stackoverflow.com/users/julianocosta89" },
+  { credly = "https://www.credly.com/users/julianocosta89/badges/credly" }
 ]

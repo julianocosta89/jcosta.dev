@@ -1,7 +1,7 @@
 +++
 title = 'Sample Smarter, Not Harder (Or Not At All!)'
 date = 2026-11-11
-description = "Sample Smarter, Not Harder (Or Not At All!)."
+description = "Sampling as a performance and cost strategy across the telemetry pipeline, demonstrated on the OpenTelemetry Demo, from KubeCon. Recording, slides and example code."
 tags = [
     'OpenTelemetry',
     'Sampling',
