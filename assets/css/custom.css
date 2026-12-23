@@ -11,10 +11,18 @@
 #single_header ~ footer {
   --reading-panel-pad: clamp(1rem, 4vw, 2.5rem);
   max-width: none;
-  /* Keep children's margins inside, or they leave gaps between the parts. */
-  display: flow-root;
   padding-inline: var(--reading-panel-pad);
   background-color: rgba(var(--color-neutral), 0.92);
+}
+
+/*
+  Keep children's margins inside, or they leave gaps between the parts.
+  Not for the section: it is a flex container already, and overriding its
+  display stacks the table of contents above the text on wide screens.
+*/
+#single_header,
+#single_header ~ footer {
+  display: flow-root;
 }
 
 html.dark #single_header,
