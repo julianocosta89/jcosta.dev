@@ -3,7 +3,7 @@
   publish = "public"
 
 [build.environment]
-  HUGO_VERSION = "0.172.4"
+  HUGO_VERSION = "0.173.0"
 
 [context.production]
   command = "hugo --gc --minify --baseURL https://jcosta.dev/"
